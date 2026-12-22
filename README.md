@@ -1,0 +1,67 @@
+# Daybreak Extras
+
+Extra changes on top of **Daybreak 2.1.9 Hotfix-1** for Elden Ring Nightreign.
+Unofficial: not made or supported by Team Daybreak, so please don't report problems with it to them.
+
+## You need
+
+- Elden Ring Nightreign with `nightreign.exe` version 1.3.3.0 (right-click it > Properties > Details)
+- Daybreak **2.1.9 Hotfix-1**, installed and working. Other versions won't work.
+- The game set to English (only the English text is included)
+
+## Install
+
+Steps 1, 2 and 3 are optional.
+
+1. (Optional) Close the game.
+2. (Optional) Back up your save folder: press `Win + R`, enter `%APPDATA%\Nightreign`, and copy what's in there somewhere safe.
+3. (Optional) Make a copy of your whole Daybreak folder. That is your way back.
+4. Download `Daybreak-Extras.zip` from [Releases](../../releases/latest) and unzip it.
+5. Drag `mod`, `dll` and `Daybreak Launcher - 2.1.9 Hotfix-1.me3` into your Daybreak folder, and say **yes** to replacing files.
+6. Start the game with that launcher, as usual.
+
+If you play together, everyone should install the same version.
+
+**Uninstall:** go back to the copy from step 3, or reinstall Daybreak 2.1.9 Hotfix-1 if you skipped it. Take off and sell the two new relics before you do.
+
+## What's new
+
+**Wylder**
+- With a relic that has "Art activation spreads fire" (or The Wylder's Stake), his ult takes on your weapon's affinity: Bayle's lightning, blood, holy, rot, ghostflame or fire. Greases and weapon buffs count too. The holy one also heals.
+- **The Wylder's Stake** (red relic, Small Jar Bazaar, 1000 murk): affinity ult, +1 skill use, fire ult
+- **Shared Sixth Sense** (red deep relic, Small Jar Bazaar, 1000 murk): nearby allies also survive a fatal blow, skill causes blood loss, starts with an Uplifting Aromatic
+
+**Revenant**
+- Summon the last three enemies you killed, from the same menu as her family. Killing the same enemy three times gives you three of it.
+- With the relic that fully summons the family, her ult also brings out copies of those enemies.
+- Her claws, now called "grenouille", use the talon moveset with her ghost claws. Her starting pair has the Shared Order skill.
+
+**Executor**
+- In his beast form, allies can ride him: hold Y to climb on or off, tap Y to change seat. Two seats.
+
+**Guardian**
+- Bigger skill and ult, faster stamina recovery, and a charged guard counter with shields, torches and heavy thrusting swords
+
+**Scholar**
+- His first two item slots never lose a used-up item. Graces, bubble parries and his ult give one back.
+
+**Everyone**
+- Seven greases from the Elden Ring DLC, and greases work on almost every weapon
+- Night of Dregs shows its stacks below the stamina bar
+- Steel Guard works with torches
+- The Crossed Legs relic builds up madness much faster
+- The 13 "(Invader)" weapons can be used from level 1
+- The rain after the second night boss does normal damage
+- Minecraft stone sounds for Raider's block and the Pickaxe
+- "Hero of Zamor" is now "Hero of Zemmour"
+- The Roundtable Hold uses the original game's weather, so its lighting may look different from normal Daybreak
+
+## Not tested yet
+
+Almost all of this was tested solo. Riding with a real friend, seeing each other's summons, and Shared Sixth Sense on a real ally still need testing. If something breaks, say what you were doing and which character you were playing.
+
+## Credits
+
+- [Daybreak](https://www.nexusmods.com/eldenringnightreign/mods/578) by Team Daybreak, which this is built on
+- [NightreignModSource](https://github.com/aa903061825/NightreignModSource) (MIT) and [MinHook](https://github.com/TsudaKageyu/minhook) (BSD), used in the DLL. Their licences are in `LICENSES.txt`.
+- Elden Ring and Nightreign belong to FromSoftware and Bandai Namco. Minecraft sounds belong to Mojang.
