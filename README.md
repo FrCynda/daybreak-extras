@@ -27,7 +27,7 @@ If you play together, everyone should install the same version.
 ## What's new
 
 **Wylder**
-- With a relic that has "Art activation spreads fire" (or The Wylder's Stake), his ult takes on your weapon's affinity: Bayle's lightning, blood, holy, rot, ghostflame or fire. Greases and weapon buffs count too. The holy one also heals.
+- With a relic that has "Art activation spreads fire" (or The Wylder's Stake), his ult takes on your weapon's affinity: lightning, blood, holy, rot, ghostflame, fire, black flame, bloodflame, poison, frenzied flame, gravity or death blight. Greases, weapon buffs and effects your weapon rolled count too, and several can mix. The holy one also heals and gets a downed ally up at once, however many bars they have.
 - **The Wylder's Stake** (red relic, Small Jar Bazaar, 1000 murk): affinity ult, +1 skill use, fire ult
 - **Shared Sixth Sense** (red deep relic, Small Jar Bazaar, 1000 murk): nearby allies also survive a fatal blow, skill causes blood loss, starts with an Uplifting Aromatic
 
@@ -45,7 +45,19 @@ If you play together, everyone should install the same version.
 **Scholar**
 - His first two item slots never lose a used-up item. Graces, bubble parries and his ult give one back.
 
+**Playing solo**
+- When you go down you rise as a spirit next to your body. Hit your body to revive yourself, like you would a teammate. You have 15 seconds, or no limit during the night bosses and the Nightlord.
+- If the spirit dies or time runs out, it's a normal death. Wending Grace is only used up in the night boss and Nightlord fights, as usual.
+- Never active with teammates.
+
+**Umbral Wastes** (boss practice)
+- New entry in the Roundtable Hold menu, above the Sparring Grounds. It replaces the Garden and Shore entries. Talk to Recluse there to fight more than 160 bosses and fights as often as you like.
+- Nightlords start as in their real fight, one phase at a time or most of them as a Full Fight. Everdark versions are included.
+- Pick how strong the boss is, from Dim Night to Eternal Night. You lose no runes or levels when you die.
+- To leave, pick "Return to the Roundtable" in her list or any other place in the menu.
+
 **Everyone**
+- Weapons dropped in death blight ruins also build up death blight
 - Seven greases from the Elden Ring DLC, and greases work on almost every weapon
 - Night of Dregs shows its stacks below the stamina bar
 - Steel Guard works with torches
@@ -58,7 +70,7 @@ If you play together, everyone should install the same version.
 
 ## Not tested yet
 
-Almost all of this was tested solo. Riding with a real friend, seeing each other's summons, and Shared Sixth Sense on a real ally still need testing. If something breaks, say what you were doing and which character you were playing.
+Almost all of this was tested solo. The Umbral Wastes are new and still have rough edges; go there alone, not with friends in your group. Riding with a real friend, seeing each other's summons, and Shared Sixth Sense on a real ally still need testing. If something breaks, say what you were doing and which character you were playing.
 
 ## Credits
 
