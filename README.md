@@ -33,6 +33,7 @@ If you play together, everyone should install the same version.
 
 **Revenant**
 - Summon the last three enemies you killed, from the same menu as her family. Killing the same enemy three times gives you three of it.
+- In the Umbral Wastes or the Sparring Grounds you can also pick your three summons yourself (see Iron Menial below).
 - With the relic that fully summons the family, her ult also brings out copies of those enemies.
 - Her claws, now called "grenouille", use the talon moveset with her ghost claws. Her starting pair has the Shared Order skill.
 
@@ -51,12 +52,20 @@ If you play together, everyone should install the same version.
 - Never active with teammates.
 
 **Umbral Wastes** (boss practice)
-- New entry in the Roundtable Hold menu, above the Sparring Grounds. It replaces the Garden and Shore entries. Talk to Recluse there to fight more than 160 bosses and fights as often as you like.
-- Nightlords start as in their real fight, one phase at a time or most of them as a Full Fight. Everdark versions are included.
+- New entry in the Roundtable Hold menu, above the Sparring Grounds. It replaces the Garden and Shore entries. Talk to Recluse there (Revenant, if you play Recluse) to fight more than 170 bosses and fights as often as you like, with a controller or the mouse.
+- Nightlords start as in their real fight, one phase at a time or most of them as a Full Fight. Everdark versions are included, and so are Harmonia's giant worm phase and versions of Gladius that stay whole, stay split, or fight with or without the sword.
+- A fog wall keeps Everdark Maris and Caligo inside the arena.
 - Pick how strong the boss is, from Dim Night to Eternal Night. You lose no runes or levels when you die.
 - To leave, pick "Return to the Roundtable" in her list or any other place in the menu.
 
+**Iron Menial** (weapons, items and summons)
+- He stands in the Umbral Wastes. The same menu also opens from Sparring Equipment in the Sparring Grounds, with the original menu still in it.
+- Any weapon, with any skill it can have, its affinity and level (normal to +3, or mutated red), and up to four passives, demerits or griefs of your choice, new Daybreak ones included
+- Consumables, skills, sorceries and incantations, and you choose the slot they go to
+- Playing Revenant, you can also pick from more than 150 enemies to summon
+
 **Everyone**
+- The camera moves further back while Tricephalos is split
 - Weapons dropped in death blight ruins also build up death blight
 - Seven greases from the Elden Ring DLC, and greases work on almost every weapon
 - Night of Dregs shows its stacks below the stamina bar
@@ -68,9 +77,15 @@ If you play together, everyone should install the same version.
 - "Hero of Zamor" is now "Hero of Zemmour"
 - The Roundtable Hold uses the original game's weather, so its lighting may look different from normal Daybreak
 
+## Known problems
+
+- Some sounds can stop playing after a while. If that happens, restart the game.
+- In the Umbral Wastes, the menus can overlap the health bars.
+- In the Everdark Sentient Pest fight, the maggot that hatches from the egg can be locked onto and killed, which isn't right.
+
 ## Not tested yet
 
-Almost all of this was tested solo. The Umbral Wastes are new and still have rough edges; go there alone, not with friends in your group. Riding with a real friend, seeing each other's summons, and Shared Sixth Sense on a real ally still need testing. If something breaks, say what you were doing and which character you were playing.
+Almost all of this was tested solo. The Umbral Wastes still have rough edges; go there alone, not with friends in your group. The newest parts have barely been tried: normal Sentient Pest, the fog wall, weapons with four passives or the mutated level, choosing the slot, and Revenant standing in for Recluse. Riding with a real friend, seeing each other's summons, and Shared Sixth Sense on a real ally still need testing. If something breaks, say what you were doing and which character you were playing.
 
 ## Credits
 
