@@ -61,7 +61,9 @@ If you play together, everyone should install the same version.
 **Iron Menial** (weapons, items and summons)
 - He stands in the Umbral Wastes. The same menu also opens from Sparring Equipment in the Sparring Grounds, with the original menu still in it.
 - Any weapon, with any skill it can have, its affinity and level (normal to +3, or mutated red), and up to four passives, demerits or griefs of your choice, new Daybreak ones included
-- Consumables, skills, sorceries and incantations, and you choose the slot they go to
+- Consumables, skills, sorceries and incantations
+- You choose the slot, and it goes straight there. A weapon that was in it moves to a free slot.
+- The menus look and scroll like the game's own Sparring Equipment, which you can open from him too
 - Playing Revenant, you can also pick from more than 150 enemies to summon
 
 **Everyone**
@@ -77,15 +79,9 @@ If you play together, everyone should install the same version.
 - "Hero of Zamor" is now "Hero of Zemmour"
 - The Roundtable Hold uses the original game's weather, so its lighting may look different from normal Daybreak
 
-## Known problems
-
-- Some sounds can stop playing after a while. If that happens, restart the game.
-- In the Umbral Wastes, the menus can overlap the health bars.
-- In the Everdark Sentient Pest fight, the maggot that hatches from the egg can be locked onto and killed, which isn't right.
-
 ## Not tested yet
 
-Almost all of this was tested solo. The Umbral Wastes still have rough edges; go there alone, not with friends in your group. The newest parts have barely been tried: normal Sentient Pest, the fog wall, weapons with four passives or the mutated level, choosing the slot, and Revenant standing in for Recluse. Riding with a real friend, seeing each other's summons, and Shared Sixth Sense on a real ally still need testing. If something breaks, say what you were doing and which character you were playing.
+Almost all of this was tested solo. Go to the Umbral Wastes alone, not with friends in your group. Still untested: the maggot hatching from its egg during a whole Everdark Sentient Pest fight (it shouldn't be possible to lock onto it or kill it any more), and taking a weapon when all six slots are full. Riding with a real friend, seeing each other's summons, and Shared Sixth Sense on a real ally still need testing too. If something breaks, say what you were doing and which character you were playing.
 
 ## Credits
 
