@@ -56,7 +56,7 @@ He stands in the Umbral Wastes and gives you whatever you want to try. In the Sp
 - **Duplicate Weapon:** copies one you're holding, with everything on it
 - **Search and favorites:** F3 (Y on an Xbox controller) searches a list, X marks a favorite so it comes first
 - **Presets:** save what you carry, or Revenant's summons, under a name
-- **Settings:** Revenant's starting claws, how paired weapon icons look, and the wider boss cameras, which you can adjust during a test fight. They are also in `dll/daybreak_extras.ini`.
+- **Settings:** Unlock Hexer's Sangraal (a relic vessel for every Nightfarer, any color in every slot), choose Revenant's starting claws, how paired weapon icons look, and the wider boss cameras, which you can adjust during a test fight. They are also in `dll/daybreak_extras.ini`.
 
 ### Sparring Settings
 
